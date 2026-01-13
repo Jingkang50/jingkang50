@@ -16,7 +16,7 @@
 
 ## 📈 GitHub Stats
 
-![Jingkang50's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jingkang50&show_icons=true&theme=radical)
+![Jingkang50's GitHub stats](https://github-readme-stats-one-bice.vercel.app/api?username=jingkang50&show_icons=true&include_all_commits=true&role=OWNER,COLLABORATOR)
 
 ---
 
