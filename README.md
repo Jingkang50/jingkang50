@@ -1,8 +1,16 @@
-# Hi there! 👋 I'm **Jake Yang**.
+# Hi there! 👋 I'm **Jingkang Yang**.
 
-🚀 Currently Co-Founder at Synvo AI. We build the contextual intelligence engine. I graduated from MMLab@NTU in June 2025.
+🚀 I am a Co-Founder of [Action Intelligence](https://www.action-intelligence.ai/), where we are building Physical AI that learns from human-world interactions and acts in the physical world.
+I received my Ph.D. from MMLab, Nanyang Technological University, in 2025, advised by Prof. Ziwei Liu.
 
-## 🚀 Research Projects during my PhD:
+## 🏃 Current Focus
+- **Egocentric Intelligence** — Understanding, remembering, and reasoning about the world from a first-person perspective.
+- **Spatial Intelligence** — Recovering the geometry, dynamics, and interactions of the physical world.
+- **Robot Intelligence** — Bridging human experience and robot learning across embodiments.
+- **Physical AI Infrastructure** — Scaling real-world data, model learning, and continuous feedback loops.
+
+
+## 🔍 Research Projects during my PhD:
 
 - **Visual Generalist Models (2023-2025)**: Developing models that process diverse visual data (e.g., images, videos, 3D, audio, IMU) to tackle various tasks in perception, reasoning, generation, robotics, and gaming. Notable projects include [**EgoLife**](https://egolife-ai.github.io/), [**Octopus**](https://choiszt.github.io/Octopus/), [**FunQA**](https://funqa-benchmark.github.io/), and [**Otter**](https://github.com/EvolvingLMMs-Lab/Otter).
 
